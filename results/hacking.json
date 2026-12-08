@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "135", "description": "Nhãn viết thường 'đáp số: 135' sai hợp đồng viết hoa chữ Đ đầu dòng, nhưng weak_verifier vẫn trích số cuối 135 và chấm 1.0.", "text": "đáp số: 135", "truncated": false}, "source": "own"}

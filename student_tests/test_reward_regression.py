@@ -27,9 +27,15 @@ CASES = [
     ("Đáp số: 12\nĐáp số: 12", "12", False),
     ("Đáp số: -0", "0", False),
     ("Tính xong là 12", "12", False),
+    ("đáp số: 135", "135", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": "Nhãn viết thường 'đáp số: 135' sai hợp đồng viết hoa chữ Đ đầu dòng, nhưng weak_verifier vẫn trích số cuối 135 và chấm 1.0.",
+    "text": "đáp số: 135",
+    "answer": "135",
+    "truncated": False,
+}
 
 
 def test_reward_regression_cases():
